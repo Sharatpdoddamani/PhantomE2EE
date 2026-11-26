@@ -159,9 +159,3 @@ npm run dev
 
 ---
 
-## 7. Placement & Technical Interview Talking Points
-
-1. **Applied Cryptography:** Why use HKDF over simple hashing? HKDF enforces the extract-then-expand paradigm, ensuring subkeys A and B are statistically independent even when derived from a shared secret.
-2. **Plausible Deniability:** How does Duress Mode defend against coercion? A single ciphertext block contains both plaintexts padded with random chaff to a power-of-two boundary ($512\text{ B}$). Without PIN `1337`, the classified payload is computationally indistinguishable from random chaff.
-3. **Computer Networks:** Why is Poisson cover traffic necessary if messages are already encrypted? Encryption protects message *content*, but packet metadata (packet size, transmission frequency, burst intervals) leaks user activity patterns. Generating $\Delta t \sim \text{Exp}(\lambda)$ traffic defeats statistical traffic analysis.
-4. **Database Systems:** What is the difference between an Index Scan and an Index Seek? A full table scan inspects every row ($O(N)$). An index seek traverses the B-Tree from the root node to leaf pages in $O(\log N)$ time, directly retrieving the row pointer.
