@@ -489,30 +489,5 @@ The server stores **only**:
 - IP addresses or session identifiers
 - User passwords (there are none — keys are the identity)
 
----
-
-## 18. Placement / Interview Talking Points
-
-| CS Domain | Feature | Concept |
-|-----------|---------|---------|
-| **Applied Cryptography** | ECDH key exchange | Diffie-Hellman on elliptic curves; shared secret never transmitted |
-| **Applied Cryptography** | AES-256-GCM | Authenticated encryption with associated data (AEAD); prevents tampering |
-| **Applied Cryptography** | ECDSA-SHA256 | Digital signature; proves sender identity and message integrity |
-| **Applied Cryptography** | HKDF-SHA256 | RFC 5869 key derivation; derives multiple subkeys from one secret |
-| **Applied Cryptography** | Dual-vault deniable encryption | Coercion-resistant cryptography; plausible deniability |
-| **Applied Cryptography** | Shannon entropy | H(X) = -Σ p(x)log₂p(x); measures information randomness |
-| **Computer Networks** | WebRTC DataChannel | P2P data channel using ICE/STUN/TURN; NAT traversal |
-| **Computer Networks** | WebSocket relay | Full-duplex TCP-based real-time channel; server as signaling relay |
-| **Computer Networks** | MTU / framing | 1500-byte Ethernet MTU; 1420-byte payload after TCP/IP headers |
-| **Computer Networks** | Poisson cover traffic | Exponential inter-arrival: Δt = -ln(U)/λ; defeats timing analysis |
-| **Computer Networks** | RTT / jitter | Latency measurement; σ-jitter from rolling history |
-| **DBMS** | B-Tree composite index | (mailbox_hash, created_at): O(log N) seeks vs O(N) scans |
-| **DBMS** | SQLite WAL mode | Write-ahead logging; non-blocking concurrent reads during writes |
-| **DBMS** | EXPLAIN QUERY PLAN | Execution plan analysis; confirms index is used |
-| **DBMS** | Zero-knowledge schema | No plaintext in any column; cryptographic shredding on burn |
-| **Full Stack** | FastAPI + SQLAlchemy | Async Python backend; ORM with migration support |
-| **Full Stack** | React 18 + Vite | Component-based UI; HMR, code-splitting, Web Workers |
-| **Full Stack** | Web Crypto API | Native browser cryptography; hardware-backed key storage |
-| **Steganography** | LSB embedding | Modifies bit-0 of RGB channels; PSNR ≥ 50 dB = imperceptible |
 | **Steganography** | PRNG-scattered LSBs | Seeded from recipient's public key; defeats sequential LSB detectors |
 | **Steganography** | Chi-Square PoV test | Westfeld & Pfitzmann attack; PoV histogram statistical test |
